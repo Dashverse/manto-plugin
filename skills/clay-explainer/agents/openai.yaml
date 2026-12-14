@@ -1,0 +1,14 @@
+interface:
+  display_name: "Clay explainer"
+  short_description: "A 70-second claymation explainer ad with two characters"
+  default_prompt: "Use $clay-explainer to make a claymation explainer ad about my product"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

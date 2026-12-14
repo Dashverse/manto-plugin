@@ -1,0 +1,14 @@
+interface:
+  display_name: "Recast a video"
+  short_description: "Swap people, products or places in your video, same motion"
+  default_prompt: "Use $video-recast to swap the product in my video and keep the same motion"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

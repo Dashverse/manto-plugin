@@ -1,0 +1,19 @@
+{
+  "name": "manto",
+  "owner": {
+    "name": "Dashverse",
+    "url": "https://manto.ai",
+    "email": "creator@dashverse.ai"
+  },
+  "metadata": {
+    "description": "Create images, video, voiceover, music and sound effects in your Manto projects, and assemble them into finished video."
+  },
+  "plugins": [
+    {
+      "name": "manto",
+      "source": "./",
+      "description": "Create images, video, voiceover, music and sound effects in your Manto projects, and assemble them into finished video.",
+      "version": "1.1.0"
+    }
+  ]
+}

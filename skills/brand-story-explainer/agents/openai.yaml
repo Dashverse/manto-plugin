@@ -1,0 +1,14 @@
+interface:
+  display_name: "Brand story explainer"
+  short_description: "A prompt pack for a narrated 2D animated brand story ad"
+  default_prompt: "Use $brand-story-explainer to write the prompts for a narrated 2D animated story ad for my brand"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

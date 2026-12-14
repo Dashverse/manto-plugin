@@ -1,0 +1,27 @@
+{
+  "name": "manto",
+  "displayName": "Manto",
+  "version": "1.1.0",
+  "description": "Create images, video, voiceover, music and sound effects in your Manto projects, and assemble them into finished video.",
+  "author": {
+    "name": "Dashverse",
+    "url": "https://manto.ai",
+    "email": "creator@dashverse.ai"
+  },
+  "homepage": "https://manto.ai/mcp",
+  "license": "MIT",
+  "keywords": [
+    "manto",
+    "video-generation",
+    "image-generation",
+    "voiceover",
+    "music",
+    "ugc",
+    "agent-skills",
+    "mcp"
+  ],
+  "repository": "https://github.com/Dashverse/manto-plugin",
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": ".cursor-plugin/mcp.json"
+}

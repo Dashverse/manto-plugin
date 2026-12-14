@@ -1,0 +1,14 @@
+interface:
+  display_name: "Viral effect video"
+  short_description: "Your photo turned into a trend effect or a scene video"
+  default_prompt: "Use $viral-effect-video to turn my photo into a viral effect video"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "manto",
+  "version": "1.1.0",
+  "description": "Create images, video, voiceover, music and sound effects in your Manto projects, and assemble them into finished video.",
+  "author": {
+    "name": "Dashverse",
+    "email": "creator@dashverse.ai",
+    "url": "https://manto.ai"
+  },
+  "homepage": "https://manto.ai",
+  "keywords": [
+    "video",
+    "ai video",
+    "image generation",
+    "voiceover",
+    "music",
+    "ugc",
+    "editing"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "interface": {
+        "displayName": "Manto",
+        "shortDescription": "Turn ideas into finished video",
+        "longDescription": "Manto turns your ideas into videos. Describe a scene, share a photo or paste a story, and Manto brings it to life: cinematic shots, characters who look the same from scene to scene, voices, music and sound effects, all cut together into a video that's ready to share.\n\nWith Manto, you can:\n• Put yourself in any scene: share a selfie and step into a film set, a far-off city or a cosy café.\n• Bring a photo to life, from a family snapshot to your pet's best portrait.\n• Turn a story, a script or a single line into a short film, an animated tale or a movie trailer.\n• Make reels, shorts and thumbnails for your social feeds, in vertical or widescreen.\n• Give your characters voices, then add music, sound effects, titles and subtitles.\n• Rework videos you already have: dub them into another language, swap in new people or products, add camera angles, or switch them between vertical and widescreen.\n• Shoot your own products and designs, from T-shirts to candles, on models and in styled scenes.\n• Create with a wide range of image, video and audio models, all in one place.\n\nEverything you make is saved to your Manto account, so you can keep editing it in the Manto app. Connect your Manto account to get started.",
+        "developerName": "Dashverse",
+        "category": "Creativity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://manto.ai",
+        "privacyPolicyURL": "https://manto.ai/privacy-policy",
+        "termsOfServiceURL": "https://manto.ai/terms-and-conditions",
+        "supportURL": "https://manto.ai/support",
+        "defaultPrompt": [
+          "Make an 18-second cinematic short: a hiker comes face to face with a T. rex in a misty forest, with a score",
+          "Make a 30-second trailer for my fantasy story: a lone archer on a stone bridge, floating islands behind her",
+          "Shoot my T-shirt design two ways: on a skater mid-trick, and held up in a studio product shot"
+        ],
+        "brandColor": "#423BE5",
+        "brandColorDark": "#8CA0FF",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+interface:
+  display_name: "Talking presenter"
+  short_description: "A presenter on camera delivering your script, lip-synced"
+  default_prompt: "Use $talking-presenter to make a presenter deliver my product announcement script"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

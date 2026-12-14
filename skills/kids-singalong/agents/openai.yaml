@@ -1,0 +1,14 @@
+interface:
+  display_name: "Kids sing-along video"
+  short_description: "A cartoon sing-along video with a cast acting out your song"
+  default_prompt: "Use $kids-singalong to turn my kids' song into a cartoon sing-along video"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

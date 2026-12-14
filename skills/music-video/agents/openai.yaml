@@ -1,0 +1,14 @@
+interface:
+  display_name: "Music video"
+  short_description: "A music video with the artist singing or rapping on screen"
+  default_prompt: "Use $music-video to make a K-pop music video for my song with a performing idol group"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

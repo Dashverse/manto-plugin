@@ -1,0 +1,14 @@
+interface:
+  display_name: "Social Content Director"
+  short_description: "A plan of Reels, Shorts and TikToks for your social account"
+  default_prompt: "Use $social-content-director to plan a month of Reels for my bakery's Instagram"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

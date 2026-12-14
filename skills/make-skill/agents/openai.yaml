@@ -1,0 +1,14 @@
+interface:
+  display_name: "Make a skill"
+  short_description: "Save a way of working as a skill your workspace reuses"
+  default_prompt: "Use $make-skill to save what we just did as a skill for my next videos"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

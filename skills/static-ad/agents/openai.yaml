@@ -1,0 +1,14 @@
+interface:
+  display_name: "Static ad"
+  short_description: "An on-brand ad poster with a headline and call to action"
+  default_prompt: "Use $static-ad to make an on-brand ad poster for my product with a headline and call to action"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

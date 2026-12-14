@@ -1,0 +1,14 @@
+interface:
+  display_name: "Script to video"
+  short_description: "A script made into a film with a consistent, speaking cast"
+  default_prompt: "Use $script-to-video to turn my script into a short film with a consistent cast and dialogue"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

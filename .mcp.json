@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "manto": {
+      "type": "http",
+      "url": "https://mcp.manto.ai/mcp"
+    }
+  }
+}

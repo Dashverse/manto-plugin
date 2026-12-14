@@ -1,0 +1,14 @@
+interface:
+  display_name: "Multi-camera edit"
+  short_description: "Turn a single-angle clip into a multi-camera edit with cuts"
+  default_prompt: "Use $multi-cam-edit to make my one-camera interview look like a multi-camera shoot"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

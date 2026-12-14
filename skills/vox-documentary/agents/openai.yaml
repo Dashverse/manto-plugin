@@ -1,0 +1,14 @@
+interface:
+  display_name: "Explainer documentary"
+  short_description: "A researched mini-documentary with kinetic type, maps and charts"
+  default_prompt: "Use $vox-documentary to make a short documentary on why cities have grid streets"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

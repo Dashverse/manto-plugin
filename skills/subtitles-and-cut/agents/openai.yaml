@@ -1,0 +1,14 @@
+interface:
+  display_name: "Subtitles and cut"
+  short_description: "Trim, resize, join and caption footage you already have"
+  default_prompt: "Use $subtitles-and-cut to trim my clips, join them and add captions"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"

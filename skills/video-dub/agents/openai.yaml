@@ -1,0 +1,14 @@
+interface:
+  display_name: "Dub a video"
+  short_description: "Dub your video into another language, voices lip-synced"
+  default_prompt: "Use $video-dub to dub my video into Spanish with lip sync"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#423BE5"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Manto"
+      description: "Manto"
+      transport: "streamable_http"
+      url: "https://mcp.manto.ai/mcp"
