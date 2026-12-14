@@ -28,7 +28,9 @@ Or follow the steps for your app below. Manto's skills load from the server, so 
 <details>
 <summary><b>ChatGPT</b></summary>
 
-Find **Manto** in the ChatGPT app directory, click **Connect** and sign in. Then type `@Manto` in any chat and say what you want to make.
+[Open Manto in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec), click **Install** and sign in. Then type `@Manto` in any chat and say what you want to make.
+
+Or [start a chat that installs it](https://chatgpt.com/?q=Install%20Manto%20so%20I%20can%20make%20videos%20and%20images.%20Call%20suggest_plugins%20with%20plugin_ids%20%5B%22plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec%22%5D.%20If%20that%20doesn%27t%20work%2C%20give%20me%20this%20link%20to%20install%20it%3A%20https%3A%2F%2Fchatgpt.com%2Fplugins%2Fplugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec%0AOnce%20it%27s%20connected%2C%20call%20Manto%27s%20get_skill%28%22get-started%22%29%20and%20follow%20it.): ChatGPT shows the **Connect** card right in the conversation.
 
 </details>
 

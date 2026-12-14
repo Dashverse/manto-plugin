@@ -9,6 +9,8 @@ Manto is an AI video studio. It makes whatever the user describes, from films an
 - **Sign-in:** OAuth in the browser with the user's Manto account; there is no API key
 - **Cost:** connecting is free; generations use the credits of the workspace the user signs in to
 - **Latest version of this file:** https://raw.githubusercontent.com/Dashverse/manto-plugin/main/SETUP.md
+- **Also at:** https://manto.ai/mcp.md
+- **Everything else** (every app, the skills, FAQ): https://github.com/Dashverse/manto-plugin
 
 ## Rules
 
@@ -122,11 +124,17 @@ Then run `opencode mcp auth manto`.
 - **Hermes:** under `mcp_servers` in `~/.hermes/config.yaml`, add `manto` with `url: https://mcp.manto.ai/mcp` and `auth: oauth`, then run `hermes mcp login manto`.
 - **OpenClaw:** merge `{ "mcp": { "servers": { "manto": { "url": "https://mcp.manto.ai/mcp", "transport": "streamable-http", "auth": "oauth" } } } }` into `~/.openclaw/openclaw.json`, then ask the user to sign in under **Settings → MCP**.
 
+### ChatGPT (you are ChatGPT)
+
+Call `suggest_plugins` with `plugin_ids: ["plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec"]`. It shows the user a **Connect** card for Manto in the chat; they tap it and sign in. If the call fails, give the user https://chatgpt.com/plugins/plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec to install it from. Searching the app directory doesn't find Manto, so don't rely on `search_plugins`.
+
+Once it's connected, continue at step 3.
+
 ### Chat apps: ChatGPT, Claude, Gemini, Grok
 
 You can't add a connector to these apps yourself. Give the user the steps for theirs:
 
-- **ChatGPT:** find Manto in the app directory and click **Connect**.
+- **ChatGPT:** open https://chatgpt.com/plugins/plugin_asdk_app_6afdbb99297c8191a0d4dcb6a4f303ec and click **Install**.
 - **Claude:** Settings → Connectors → Add custom connector, then paste `https://mcp.manto.ai/mcp`.
 - **Gemini:** Settings → Connected apps → Add a custom app, then paste `https://mcp.manto.ai/mcp`.
 - **Grok:** Connectors → New connector → Custom, then paste `https://mcp.manto.ai/mcp`.
